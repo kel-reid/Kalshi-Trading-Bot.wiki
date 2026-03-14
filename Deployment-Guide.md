@@ -1,5 +1,3 @@
-# Production Deployment Verification Guide
-
 This guide outlines the step-by-step process to verify that the Kalshi Trading Bot is successfully running on the DigitalOcean Droplet and that the local observability stack (Prometheus & Grafana) is correctly receiving its live metrics over the internet.
 
 ## 1. Verify the Droplet (The Bot)
