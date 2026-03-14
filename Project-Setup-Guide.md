@@ -1,5 +1,3 @@
-# Kalshi Bot Deployment Guide (DigitalOcean & tmux)
-
 To properly run your market-making bot 24/7 without worrying about your laptop going to sleep, losing internet, or running out of power, deploying it to a small remote server is highly recommended. 
 
 This guide details how to spin up a basic **$6/month DigitalOcean Droplet** and run the bot permanently in the background using `tmux`.
