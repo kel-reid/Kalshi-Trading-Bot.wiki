@@ -4,8 +4,6 @@ Welcome to the **Kalshi Algorithmic Market Maker Bot** Knowledge Base.
 
 This system provides continuous dual-sided liquidity (bids and asks) on the Kalshi prediction exchange using a high-performance, asynchronous Avellaneda-Stoikov pricing engine with active inventory skewing, automated seasonal sports discovery, and hardened cloud infrastructure.
 
-> **Reading Order**: [1. Setup Guide](Setup-Guide) -> [2. Architecture Decisions](Architecture-Decisions) -> [3. Sports Season Router](Sports-Season-Router) -> [4. Feature Roadmap](Feature-Roadmap)
-
 ---
 
 ## System Architecture
